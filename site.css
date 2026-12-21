@@ -42,7 +42,7 @@ button { font: inherit; }
 .eyebrow { margin: 0 0 10px; color: var(--accent); font: 600 13px/1.4 "Chakra Petch", sans-serif; letter-spacing: 3px; }
 .page-title { margin: 0; font: 700 clamp(38px, 5vw, 44px)/1.1 "Chakra Petch", sans-serif; letter-spacing: -.5px; }
 .page-description { max-width: 560px; margin: 13px 0 0; color: var(--text); font-size: 16px; line-height: 1.72; }
-.page-content { padding-bottom: 90px; }
+.page-content, #projects { padding-bottom: 90px; }
 .panel { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
 .section-heading { max-width: 850px; margin: 20px auto 28px; padding-top: 20px; border-top: 2px solid var(--accent); text-align: center; font: 400 clamp(23px, 3vw, 28px)/1.25 "Chakra Petch", sans-serif; }
 .site-footer { margin-top: 80px; background: var(--header); color: #8e8793; font-size: 13px; }
@@ -79,6 +79,18 @@ button { font: inherit; }
 .news-preview time { color: var(--accent); font-size: 13px; }
 .news-preview h3 { margin: 12px 0 21px; font-size: 16px; font-weight: 500; }
 .news-preview p { display: -webkit-box; overflow: hidden; margin: 0; line-height: 1.55; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* Research projects */
+.page-content.research-topics { padding-bottom: 0; }
+#projects { scroll-margin-top: var(--header-height); }
+.project-card { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; padding: clamp(18px, 3vw, 24px); }
+.project-card h3 { margin: 0 0 6px; font: 700 22px/1.28 "Chakra Petch", sans-serif; }
+.project-card p { margin: 0; font-size: 15px; color: var(--text); }
+.project-access { display: grid; gap: 4px; text-align: center; color: var(--text); }
+.project-access .button:disabled { background: #f2f1f3; border-color: var(--line); color: var(--text); cursor: not-allowed; }
+@media (max-width: 540px) {
+  .project-access { width: 100%; }
+}
 
 /* Research and teaching */
 .feature-card, .research-card, .course-card { display: grid; grid-template-columns: 295px 1fr; gap: 30px; align-items: center; padding: 24px; }
@@ -179,7 +191,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid rgba(216,70,93,.45); 
 @media (max-width: 640px) {
   .container, .header-inner { width: min(100% - 28px, 1050px); }
   .page-intro { padding: 44px 0 35px; }
-  .page-content { padding-bottom: 55px; }
+  .page-content, #projects { padding-bottom: 55px; }
   .hero { min-height: 560px; }
   .hero-content { width: min(100% - 32px, 1225px); padding: 92px 0 78px; }
   .hero-copy { font-size: 17px; }
